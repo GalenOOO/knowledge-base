@@ -91,6 +91,8 @@ Knowledge/
 | 2026-09-12 | `02-专业知识/Agent/` 新增 Harness.md（七大组件、middleware 关系、演进阶梯、厂商差异）；上下文工程.md 修订（补 context rot、Anthropic 框架、Prompt Cache、Manus/MemGPT/Amp，修正 Codex/Cursor/Trae 事实错误） |
 | 2026-09-13 | 上下文工程核心环节重构：决策权归属横切维度、隔离独立、截断谱系、外置旁路/替换写两写法、持久化改记忆模块接口、流程图重画、业界操作对应表 |
 | 2026-11-14 | 新建 `07-参考库/`；`论文绘图参考/风格1/` 收录 3 张论文图 |
+| 2026-11-29 | `专题/Skills/` 收录 `academic-research-skills`（调研、写作、审稿、筛选） |
+| 2026-11-29 | `优秀Skill收录.md` 的 Stars 与安装量改为带截至日期的快照 |
 
 **待办**
 
