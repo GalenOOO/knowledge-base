@@ -15,6 +15,18 @@
 |-------|-------|--------|------|------|------|
 | `grill-me` | 335,231 | 1.6M | 2026-11-29 | 动手前拷问计划与设计，直到决策树谈清 | [介绍](downloaded_skills/Productivity/grill-me.md) |
 
+## 功能设计
+
+| Skill | Stars | 安装量 | 截至 | 简介 | 介绍 |
+|-------|-------|--------|------|------|------|
+| `feature-design-assistant` | 34,683 | 559 | 2026-12-02 | 六阶段功能设计闭环：扫代码库 → 分批提问 → 方案对比 → 分节设计评审 → 产设计文档与任务清单 | [skills.sh](https://skills.sh/davila7/claude-code-templates/feature-design-assistant) |
+| `scope` | 1,675 | 5.4K | 2026-12-02 | 把想法拆成按阶段排序的功能计划，每功能附 `Done when:` 验收种子 | [skills.sh](https://skills.sh/jsmastery-pro/skills/scope) |
+| `architect` | 1,675 | 7.9K | 2026-12-02 | 四种模式产出技术方案 spec，需求转为编号验收标准 AC-1… | [skills.sh](https://skills.sh/jsmastery-pro/skills/architect) |
+| `technical-design-doc-creator` | 7,237 | 679 | 2026-12-02 | 按 TDD 模板产出架构决策、实现计划、风险与权衡 | [skills.sh](https://skills.sh/tech-leads-club/agent-skills/technical-design-doc-creator) |
+| `spec-driven-development` | 121,972 | 86.9K | 2026-12-02 | 写码前先写 spec 的门控流程，逐阶段人工评审；只给模板与纪律，不含需求提问与设计方法 | [skills.sh](https://skills.sh/addyosmani/agent-skills/spec-driven-development) |
+| `prd` | 41,766 | 24.9K | 2026-12-02 | 产出 PRD，覆盖需求分析与范围定义 | [skills.sh](https://skills.sh/github/awesome-copilot/prd) |
+| `bmad-agent-po` / `bmad-architecture` | 56,050 | 10.9K / 20.3K | 2026-12-02 | BMAD 方法论中的 PM 与架构 agent，分别产出 PRD 与架构主干 | [skills.sh](https://skills.sh/bmad-code-org/bmad-method/bmad-agent-po) |
+
 ## 技术可视化
 
 | Skill | Stars | 安装量 | 截至 | 简介 | 介绍 |

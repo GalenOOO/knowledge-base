@@ -27,7 +27,8 @@ Knowledge/
 │   ├── AGENTS.md             # 通用模板
 │   └── 文档生成规范.md
 ├── 02-专业知识/
-│   └── Agent/
+│   ├── Agent/
+│   └── 浏览器自动化/         # CDP
 ├── 03-手动记录/
 ├── 04-速查/
 ├── 05-协作方法/
@@ -67,6 +68,7 @@ Knowledge/
 - `01-AI行动规范/`：AGENTS 通用模板、`文档生成规范.md`（AI 直读）
 - `02-专业知识/Agent/`：ReAct、Harness、上下文工程、Steering与Follow-up
 - `02-专业知识/大模型/`：LLM-API缓存命中、LLM-API调用协议
+- `02-专业知识/浏览器自动化/`：Chrome DevTools Protocol、Playwright（概念层：定位、工作逻辑、概念关系）
 - `03-手动记录/`：待掌握知识点（harness / memory / 自演进 / Pi Agent 学习清单）、记忆设计
 - `04-速查/`：按场景选模型；常用 AI 工具安装与启动
 - `05-协作方法/`：学习开源项目、从空项目逐步开发、仓库分层与变更循环、AGENTS.md写作指南、AI编程注意事项
@@ -91,8 +93,10 @@ Knowledge/
 | 2026-09-12 | `02-专业知识/Agent/` 新增 Harness.md（七大组件、middleware 关系、演进阶梯、厂商差异）；上下文工程.md 修订（补 context rot、Anthropic 框架、Prompt Cache、Manus/MemGPT/Amp，修正 Codex/Cursor/Trae 事实错误） |
 | 2026-09-13 | 上下文工程核心环节重构：决策权归属横切维度、隔离独立、截断谱系、外置旁路/替换写两写法、持久化改记忆模块接口、流程图重画、业界操作对应表 |
 | 2026-11-14 | 新建 `07-参考库/`；`论文绘图参考/风格1/` 收录 3 张论文图 |
+| 2026-11-27 | 新建 `02-专业知识/浏览器自动化/`；收录 `Chrome-DevTools-Protocol.md`、`Playwright.md`（均只讲概念逻辑） |
 | 2026-11-29 | `专题/Skills/` 收录 `academic-research-skills`（调研、写作、审稿、筛选） |
 | 2026-11-29 | `优秀Skill收录.md` 的 Stars 与安装量改为带截至日期的快照 |
+| 2026-12-02 | `专题/Skills/优秀Skill收录.md` 新增「功能设计」分类，收录需求分析 → 功能设计 → 技术方案相关 Skill |
 
 **待办**
 
