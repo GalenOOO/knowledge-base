@@ -74,7 +74,7 @@ Knowledge/
 - `05-协作方法/`：学习开源项目、从空项目逐步开发、仓库分层与变更循环、AGENTS.md写作指南、AI编程注意事项
 - `06-经典文章/`：Harness工程
 - `07-参考库/`：图片、PPT、文章等形式与风格参考素材；`论文绘图参考/风格1/` 收录 3 张论文图
-- `专题/Skills/`：`优秀Skill收录.md` 为索引；介绍文档按类别放 `downloaded_skills/`；不保存 Skill 整包
+- `专题/Skills/`：`优秀Skill收录.md` 为索引；介绍文档按类别放 `downloaded_skills/`；不保存 Skill 整包；`generated_skills/` 存放自建 Skill（平铺，不分类别），现有 `design-review-doc`
 - `专题/视频生成/`：01 总览 → 06 分镜脚本模板；`提示词/` 为五步元提示词
 
 | 日期 | 阶段结果 |
@@ -98,6 +98,9 @@ Knowledge/
 | 2026-11-29 | `优秀Skill收录.md` 的 Stars 与安装量改为带截至日期的快照 |
 | 2026-12-02 | `专题/Skills/优秀Skill收录.md` 新增「功能设计」分类，收录需求分析 → 功能设计 → 技术方案相关 Skill |
 | 2026-12-03 | 新增命名规则：新建文档文件名加 `YYYYMMDD-` 时间前缀（AGENTS 必做 + CONTEXT 写作约定），已有文件不改名 |
+| 2026-12-03 | `03-手动记录/` 现有 8 个文件按创建日期加 `YYYYMMDD-` 前缀 |
+| 2026-12-05 | `03-手动记录/笔记/RSI/` 新增 `RSI相关技术分析.md`（Agent 层失败模式：行为、成因层、改进对象） |
+| 2026-12-10 | `专题/Skills/`：`generated_skills/` 删除 7 个空分类目录改为平铺，`Skill类别说明.md` 收窄为仅适用 `downloaded_skills/`；从 jiuwenswarm 复制自建 Skill `design-review-doc` |
 
 **待办**
 

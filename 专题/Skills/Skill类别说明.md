@@ -1,12 +1,11 @@
 # Skill 类别说明
 
-本文件介绍 `downloaded_skills` 和 `generated_skills` 两个目录下共用的 7 个 Skill 类别，分类依据来自 find-skills 技能规范。
+本文件介绍 `downloaded_skills` 目录下的 7 个 Skill 类别，分类依据来自 find-skills 技能规范。`generated_skills` 不分类，Skill 直接平铺存放。
 
 ## 目录结构
 
 ```
 downloaded_skills/        ← 社区 Skill 的介绍文档
-generated_skills/         ← 自己创建/生成的 Skill
 ├── Web Development/
 ├── Testing/
 ├── DevOps/
@@ -89,6 +88,6 @@ generated_skills/         ← 自己创建/生成的 Skill
 ## 使用建议
 
 1. **按需安装**：不要装太多 Skill，每个都会占用 Agent 上下文空间
-2. **分类存放**：社区 Skill 的介绍放入 `downloaded_skills` 对应类别，自建的放 `generated_skills`；整包用 `npx skills add` 装到 Agent，不入库
+2. **分类存放**：社区 Skill 的介绍放入 `downloaded_skills` 对应类别，自建的直接平铺在 `generated_skills`；整包用 `npx skills add` 装到 Agent，不入库
 3. **安全审查**：安装前阅读 SKILL.md，检查是否涉及文件写入、命令执行等敏感操作
 4. **定期清理**：用 `npx skills check` 检查更新，移除不再使用的 Skill
