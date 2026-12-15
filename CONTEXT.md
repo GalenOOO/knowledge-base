@@ -28,6 +28,7 @@ Knowledge/
 │   └── 文档生成规范.md
 ├── 02-专业知识/
 │   ├── Agent/
+│   ├── Agent工程质量与测试/
 │   └── 浏览器自动化/         # CDP
 ├── 03-手动记录/
 ├── 04-速查/
@@ -67,6 +68,7 @@ Knowledge/
 
 - `01-AI行动规范/`：AGENTS 通用模板、`文档生成规范.md`（AI 直读）
 - `02-专业知识/Agent/`：ReAct、Harness、上下文工程、Steering与Follow-up
+- `02-专业知识/Agent工程质量与测试/`：Agent 自动化质量门禁与变更选测、系统测试分层与录制回放
 - `02-专业知识/大模型/`：LLM-API缓存命中、LLM-API调用协议
 - `02-专业知识/浏览器自动化/`：Chrome DevTools Protocol、Playwright（概念层：定位、工作逻辑、概念关系）
 - `03-手动记录/`：待掌握知识点（harness / memory / 自演进 / Pi Agent 学习清单）、记忆设计
@@ -101,6 +103,7 @@ Knowledge/
 | 2026-12-03 | `03-手动记录/` 现有 8 个文件按创建日期加 `YYYYMMDD-` 前缀 |
 | 2026-12-05 | `03-手动记录/笔记/RSI/` 新增 `RSI相关技术分析.md`（Agent 层失败模式：行为、成因层、改进对象） |
 | 2026-12-10 | `专题/Skills/`：`generated_skills/` 删除 7 个空分类目录改为平铺，`Skill类别说明.md` 收窄为仅适用 `downloaded_skills/`；从 jiuwenswarm 复制自建 Skill `design-review-doc` |
+| 2026-12-15 | `AGENTS.md` 移除「不在 `02-专业知识/` 下新建顶级领域目录」限制；新建 `02-专业知识/Agent工程质量与测试/`，新增 `20261215-Agent自动化质量门禁与变更选测.md` 与 `20261215-系统测试分层与录制回放.md` |
 
 **待办**
 
