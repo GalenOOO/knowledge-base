@@ -29,6 +29,7 @@ Knowledge/
 ├── 02-专业知识/
 │   ├── Agent/
 │   ├── Agent工程质量与测试/
+│   ├── 基础设施/
 │   └── 浏览器自动化/         # CDP
 ├── 03-手动记录/
 ├── 04-速查/
@@ -70,13 +71,14 @@ Knowledge/
 - `02-专业知识/Agent/`：ReAct、Harness、上下文工程、Steering与Follow-up
 - `02-专业知识/Agent工程质量与测试/`：Agent 自动化质量门禁与变更选测、系统测试分层与录制回放
 - `02-专业知识/大模型/`：LLM-API缓存命中、LLM-API调用协议
+- `02-专业知识/基础设施/`：镜像与容器（镜像/容器/Docker 与构建、生成、运行流程）、沙箱与隔离机制（隔离谱系、与容器/镜像关系）、Kubernetes与Pod基础（编排逻辑、Pod 与容器关系、集群启动差异）
 - `02-专业知识/浏览器自动化/`：Chrome DevTools Protocol、Playwright（概念层：定位、工作逻辑、概念关系）
 - `03-手动记录/`：待掌握知识点（harness / memory / 自演进 / Pi Agent 学习清单）、记忆设计
 - `04-速查/`：按场景选模型；常用 AI 工具安装与启动
 - `05-协作方法/`：学习开源项目、从空项目逐步开发、仓库分层与变更循环、AGENTS.md写作指南、AI编程注意事项
 - `06-经典文章/`：Harness工程
 - `07-参考库/`：图片、PPT、文章等形式与风格参考素材；`论文绘图参考/风格1/` 收录 3 张论文图
-- `专题/Skills/`：`优秀Skill收录.md` 为索引；介绍文档按类别放 `downloaded_skills/`；不保存 Skill 整包；`generated_skills/` 存放自建 Skill（平铺，不分类别），现有 `design-review-doc`
+- `专题/Skills/`：`优秀Skill收录.md` 为索引；介绍文档按类别放 `downloaded_skills/`；不保存 Skill 整包；`generated_skills/` 存放自建 Skill（平铺，不分类别），现有 `design-review-doc`、`knowledge-doc-writer`
 - `专题/视频生成/`：01 总览 → 06 分镜脚本模板；`提示词/` 为五步元提示词
 
 | 日期 | 阶段结果 |
@@ -104,6 +106,7 @@ Knowledge/
 | 2026-12-05 | `03-手动记录/笔记/RSI/` 新增 `RSI相关技术分析.md`（Agent 层失败模式：行为、成因层、改进对象） |
 | 2026-12-10 | `专题/Skills/`：`generated_skills/` 删除 7 个空分类目录改为平铺，`Skill类别说明.md` 收窄为仅适用 `downloaded_skills/`；从 jiuwenswarm 复制自建 Skill `design-review-doc` |
 | 2026-12-15 | `AGENTS.md` 移除「不在 `02-专业知识/` 下新建顶级领域目录」限制；新建 `02-专业知识/Agent工程质量与测试/`，新增 `20261215-Agent自动化质量门禁与变更选测.md` 与 `20261215-系统测试分层与录制回放.md` |
+| 2026-12-28 | `AGENTS.md` 新增工作规则 9 与踩坑记录；新建 `02-专业知识/基础设施/`（`20261226-镜像与容器.md`、`20261228-沙箱与隔离机制.md`、`20261228-Kubernetes与Pod基础.md`）；沉淀自建 Skill `knowledge-doc-writer` |
 
 **待办**
 
